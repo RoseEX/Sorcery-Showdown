@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://bgadbcujccyp"]
+
+[ext_resource type="PackedScene" uid="uid://r5oq0n57xora" path="res://PlayerScenes/sukunaPlayer.tscn" id="1_n5i77"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_n5i77"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_q5lmb"]
+sky_material = SubResource("ProceduralSkyMaterial_n5i77")
+
+[sub_resource type="Environment" id="Environment_plgtg"]
+background_mode = 2
+sky = SubResource("Sky_q5lmb")
+tonemap_mode = 2
+glow_enabled = true
+
+[sub_resource type="BoxMesh" id="BoxMesh_q5lmb"]
+
+[node name="testMap" type="Node3D" unique_id=445093023]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1087772116]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=505078236]
+environment = SubResource("Environment_plgtg")
+
+[node name="Sukuna" parent="." unique_id=82080247 instance=ExtResource("1_n5i77")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0795746, 12.571004, 25.348904)
+
+[node name="CSGMesh3D" type="CSGMesh3D" parent="." unique_id=1914088662]
+transform = Transform3D(241.86287, 0, 0, 0, 1, 0, 0, 0, 298.74854, 0, 0, 0)
+use_collision = true
+mesh = SubResource("BoxMesh_q5lmb")

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="CursedTechnique" format=3 uid="uid://ceqat7amdti1k"]
+
+[ext_resource type="Script" uid="uid://dnldx76uxhhbl" path="res://Scripts/movesetMove.gd" id="1_4b0lk"]
+[ext_resource type="Script" uid="uid://cqbmh5x8su18i" path="res://Scripts/characterTechnique.gd" id="2_1wwoc"]
+
+[sub_resource type="Resource" id="Resource_7c2px"]
+script = ExtResource("1_4b0lk")
+metadata/_custom_type_script = "uid://dnldx76uxhhbl"
+
+[resource]
+resource_name = "Shrine"
+script = ExtResource("2_1wwoc")
+CTName = "Shrine"
+CTOwner = "Sukuna"
+Moves = [Object(Node,"unique_name_in_owner":false,"process_mode":0,"process_priority":0,"process_physics_priority":0,"process_thread_group":0,"physics_interpolation_mode":0,"auto_translate_mode":0,"editor_description":"","script":ExtResource("1_4b0lk"),"Move_Name":"","Move_Type":0,"Move_Description":"","Damage":0,"Posture_Damage":0,"goesThroughBlock":false,"Move_Length":0,"Hitbox":null,"Hitbox_Start_Time":0,"Hitbox_End_Time":0,"Hitbox_Type":0,"Projectile_Scene":null,"Projectile_Spawn_Point":null,"Projectile_Spawn_Delay":0,"Particles_Scene":null,"Particle_Spawn_Point":null,"Particle_Spawn_Time":0,"Animation_Track":null,"Animation_Length":0,"Loop":false,"Animation_Speed":0,"Move_SFX":null,"SFX_Start_Time":0)
+, SubResource("Resource_7c2px")]
+metadata/_custom_type_script = "uid://cqbmh5x8su18i"

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="characterStats" format=3 uid="uid://bjg875q537xlt"]
+
+[ext_resource type="Script" uid="uid://ce0v6f53okgg1" path="res://Scripts/characterHandler.gd" id="1_33d6u"]
+
+[resource]
+resource_name = "SukunaStats"
+script = ExtResource("1_33d6u")
+CharacterName = "Sukuna"
+MaxHP = 1000
+Cursed_Energy_Max = 8000
+Cursed_Technique = "Shrine"
+Punch_Damage = 15
+Dash_Amount = 3
+Speed = 20
+Max_Posture = 50
+metadata/_custom_type_script = "uid://ce0v6f53okgg1"
